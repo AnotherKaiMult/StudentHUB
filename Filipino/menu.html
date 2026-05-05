@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WAG KANG MAG-ARAL</title>
+    <!-- Google Font for a cute, rounded look -->
+    <link rel="stylesheet" href="https://googleapis.com">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Internal CSS to handle the "cute" styling while keeping your HTML structure */
+        body {
+            background-color: #fff0f5; /* Lavender Blush */
+            font-family: 'Fredoka', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #6d5d6e;
+        }
+
+        #dashboard {
+            background: white;
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 15px 0px #ffdae9; /* Cute flat shadow */
+            border: 5px solid #ffc1d6;
+            text-align: center;
+            max-width: 400px;
+        }
+
+        h1 {
+            color: #ff85a2;
+            font-size: 2.5em;
+            margin-bottom: 0;
+            text-shadow: 2px 2px #ffe4ed;
+        }
+
+        h2 {
+            color: #ffa4bc;
+            font-size: 1.2em;
+            margin-top: 5px;
+        }
+
+        input[type="number"] {
+            border: 3px solid #ffd1df;
+            border-radius: 15px;
+            padding: 10px;
+            font-family: 'Fredoka', sans-serif;
+            text-align: center;
+            outline: none;
+            width: 80%;
+            transition: 0.3s;
+        }
+
+        input[type="number"]:focus {
+            border-color: #ff85a2;
+        }
+
+        button {
+            background-color: #ff85a2;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-family: 'Fredoka', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 5px 0 #e66a8a;
+            transition: 0.2s;
+        }
+
+        button:active {
+            box-shadow: 0 2px 0 #e66a8a;
+            transform: translateY(3px);
+        }
+
+        #Message {
+            color: #ff4d79;
+        }
+
+        span {
+            font-weight: bold;
+            color: #ff85a2;
+            background: #fff5f8;
+            padding: 2px 8px;
+            border-radius: 10px;
+        }
+
+        hr {
+            border: 0;
+            border-top: 3px dashed #ffd1df;
+            margin: 20px 0;
+        }
+
+        em {
+            color: #bfa5ad;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div id="dashboard">
+        <h1>STUDYHUB</h1>
+        <h2>Mag-aral ka na, wag kang pabuhat!</h2>
+        
+        <label>Ilang oras na naman sasayangin mo?:</label><br>
+        <input type="number" step="any" id="hours" placeholder="Ipasok mo dito, bano!">
+        <br><br>
+        
+        <button id="submit-button" type="button">I-SUBMIT MO, DUWAG!</button>
+        
+        <p id="Message" style="font-weight: bold; font-size: 1.5em;"></p>
+        
+        <h2>KAYABANGAN SUMMARY</h2>
+        <p>Kabuuan ng Oras na Nasayang: <span id="hoursValue">0</span></p>
+        <p>Listahan ng Pagpapanggap: <span id="record">Wala pa, tamad!</span></p>
+        
+        <hr>
+        <p><em>"Umalis ka na dito, wala kang mapapala sa buhay!"</em></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
